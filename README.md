@@ -1,5 +1,6 @@
 # Hi, I'm Sabine 👋
-**Dr. Sabine Willems** · Pharmacist & medicinal chemist moving into drug-discovery data science
+**Dr. Sabine Willems** · Drug discovery scientist · *in vitro* pharmacology, translational research & data-driven analysis
+
 📍 Stockholm, Sweden · 🇩🇪 🇸🇪
 
 Drug discovery runs on screening, imaging, omics and chemistry data, but the insight usually sits between them. What I enjoy most is connecting the dots across these datasets, so that a phenotype turns into a mechanism, and a mechanism into a better compound.
